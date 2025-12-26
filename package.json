@@ -1,0 +1,17 @@
+{
+  "name": "medialert-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mysql2": "^3.9.7",
+    "node-cron": "^3.0.3",
+    "twilio": "^4.23.0"
+  }
+}
